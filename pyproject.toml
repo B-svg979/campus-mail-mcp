@@ -9,7 +9,7 @@ description = "Read-only campus email MCP with STDIO, authenticated HTTP and net
 requires-python = ">=3.11"
 dependencies = [
   "mcp==1.30.0",
-  "exchangelib==5.6.0",
+  "exchangelib==5.6.1",
   "beautifulsoup4==4.15.0",
   "pypdf==6.21.4",
   "python-dotenv>=1.2.2,<2",

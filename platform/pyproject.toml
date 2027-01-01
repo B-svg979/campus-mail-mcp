@@ -11,7 +11,7 @@ dependencies = [
   "mcp==1.30.0",
   "beautifulsoup4==4.15.0",
   "pypdf==6.21.4",
-  "python-dotenv==1.2.4",
+  "python-dotenv==1.2.5",
   "tzdata==2026.6",
 ]
 
